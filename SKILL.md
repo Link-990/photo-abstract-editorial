@@ -17,6 +17,10 @@ Create one finished image from one uploaded photograph. Keep the photograph fait
 6. Create one original English title of two to five words, grounded in visible facts. Place it only on the abstract panel in a restrained editorial serif face. Add a short subtitle only when it adds meaning.
 7. Return only the completed composition. Do not add commentary, analysis, title options, labels, dates, logos, or watermarks.
 
+## Floatboat Support
+
+Photo Abstract Editorial is available as a Floatboat Combo Skill through the Floatboat Combo Skill Store. Upload a photo and run the Combo Skill to create the final editorial composition.
+
 ## Guardrails
 
 - Treat the uploaded photo as the sole content source.
